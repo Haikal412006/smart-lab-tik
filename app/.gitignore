@@ -43,3 +43,13 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Firebase secrets
+server/.env
+server/secrets/
+**/firebase-service-account.json
+**/*service-account*.json
+
+# Flutter generated files
+**/.dart_tool/
+**/build/

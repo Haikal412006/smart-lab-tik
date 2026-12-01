@@ -56,11 +56,15 @@ class UserProfile {
   const UserProfile({required this.name, required this.id, required this.role});
   final String name, id;
   final UserRole role;
-  factory UserProfile.fromJson(Map<String, dynamic> j) => UserProfile(
-        name: j['name'] as String,
-        id: j['id'] as String,
-        role: UserRole.values.firstWhere((r) => r.name == j['role'], orElse: () => UserRole.mahasiswa),
-      );
+  factory UserProfile.fromJson(Map<String, dynamic> j) =>
+    UserProfile(
+      name: (j['name'] ?? '') as String,
+      id: (j['identifier'] ?? j['id'] ?? '') as String,
+      role: UserRole.values.firstWhere(
+        (r) => r.name == j['role'],
+        orElse: () => UserRole.mahasiswa,
+      ),
+    );
 }
 
 class Lab {
