@@ -1,0 +1,36 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "smart-lab-tik-6f2a7",
+          "appId": "1:516983350702:android:43e2ad8b0e30f948f1143f",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "smart-lab-tik-6f2a7",
+          "configurations": {
+            "android": "1:516983350702:android:43e2ad8b0e30f948f1143f",
+            "web": "1:516983350702:web:8e1b940c870f7038f1143f"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

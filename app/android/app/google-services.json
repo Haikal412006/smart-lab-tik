@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "516983350702",
+    "project_id": "smart-lab-tik-6f2a7",
+    "storage_bucket": "smart-lab-tik-6f2a7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:516983350702:android:43e2ad8b0e30f948f1143f",
+        "android_client_info": {
+          "package_name": "com.example.smart_lab_tik"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2hugiwdPTGbexXIO7stKH-BMO1MaY-Hs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
