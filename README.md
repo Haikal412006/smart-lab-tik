@@ -1,88 +1,145 @@
 # Smart Lab TIK
 
-**Pengembangan Smart Lab Berbasis Mobile dan Cloud Computing untuk Monitoring Ketersediaan Laboratorium secara Real-Time di Gedung TIK Politeknik Negeri Lhokseumawe.**
+A web-based laboratory information and reservation system developed to help students and lecturers check laboratory availability and manage laboratory reservations at the Information Technology Building, Politeknik Negeri Lhokseumawe.
 
-Smart Lab TIK merupakan aplikasi berbasis mobile yang digunakan untuk memantau ketersediaan laboratorium dan mengelola reservasi penggunaan laboratorium secara digital.
+\<p align="center">   \<img src="app/web/logo-smartlab.png" alt="Smart Lab TIK Logo" width="180"> \</p>
 
-## Teknologi yang Digunakan
+\<p align="center">
+&#x20; \*\*Flutter Web • Firebase Authentication • Cloud Firestore\*\*
+\</p>
 
-- **Flutter** — pengembangan aplikasi mobile.
-- **Firebase Authentication** — autentikasi pengguna.
-- **Cloud Firestore** — penyimpanan dan pengelolaan data secara cloud.
-- **Dart** — bahasa pemrograman aplikasi.
+\<p align="center">
+&#x20; \<a href="[https://smart-lab-tik-6f2a7.web.app/](https://smart-lab-tik-6f2a7.web.app/)">Live Demo\</a> •
+&#x20; \<a href="[https://github.com/Haikal412006/smart-lab-tik](https://github.com/Haikal412006/smart-lab-tik)">Source Code\</a>
+\</p>
 
-## Arsitektur Sistem
+---
 
-```text
-Mahasiswa / Dosen / Admin
-          |
-          v
-     Flutter App
-          |
-          | Firebase Authentication
-          | Cloud Firestore
-          v
-      Firebase Cloud
+## Overview
+
+Smart Lab TIK is designed to make laboratory information and reservation processes easier to access. Users can view laboratory availability, submit reservation requests, and monitor their reservation status through a web application.
+
+The application uses Firebase as its backend service, without requiring a separate server.
+
+## Features
+
+- **User Authentication** – Login based on user accounts and roles.
+- **Laboratory Information** – View laboratory details and availability.
+- **Reservation System** – Submit laboratory reservation requests.
+- **Reservation Management** – Manage and review reservation requests.
+- **Admin Approval** – Administrators can approve or reject reservations.
+- **Schedule Information** – View laboratory usage schedules.
+- **Reservation Validation** – Validate reservation times and prevent overlapping bookings.
+
+## Technology Stack
+
+| Technology              | Usage                       |
+| ----------------------- | --------------------------- |
+| Flutter                 | Web application development |
+| Dart                    | Main programming language   |
+| Firebase Authentication | User authentication         |
+| Cloud Firestore         | Database                    |
+| Firebase Hosting        | Application deployment      |
+| Git & GitHub            | Version control             |
+
+## Application Preview
+
+Add screenshots of the application in this section.
+
+Suggested screenshots:
+
+- `screenshots/login.png` – Login page
+- `screenshots/home.png` – Main dashboard
+- `screenshots/laboratories.png` – Laboratory list
+- `screenshots/reservation.png` – Reservation form
+- `screenshots/admin.png` – Admin reservation management
+
+Example:
+
+```markdown
+![Home Dashboard](screenshots/home.png)
 ```
 
-Aplikasi Flutter berkomunikasi langsung dengan layanan Firebase. Sistem tidak lagi menggunakan Flask dan MySQL sebagai backend runtime.
+## User Roles
 
-## Fitur Utama
+| Role      | Access                                      |
+| --------- | ------------------------------------------- |
+| Mahasiswa | View laboratories and submit reservations   |
+| Dosen     | View laboratory and reservation information |
+| Admin     | Manage and review reservations              |
 
-- Login berdasarkan peran pengguna: Mahasiswa, Dosen, dan Admin.
-- Melihat informasi dan ketersediaan laboratorium.
-- Memantau jadwal penggunaan laboratorium.
-- Mengajukan reservasi laboratorium.
-- Melihat dan mengelola data reservasi.
-- Pengelolaan informasi laboratorium oleh admin.
+## Installation and Setup
 
-## Struktur Proyek
+### 1. Clone the Repository
 
-```text
-smart_lab_tik/
-├── lib/
-│   ├── main.dart
-│   ├── api_service.dart
-│   ├── models.dart
-│   └── ...
-├── assets/
-├── android/
-├── web/
-├── pubspec.yaml
-└── README.md
+```bash
+git clone https://github.com/Haikal412006/smart-lab-tik.git
 ```
 
-## Menjalankan Aplikasi
+### 2. Open the Application Folder
 
-Pastikan Flutter SDK sudah terpasang.
+```bash
+cd smart-lab-tik/app
+```
+
+### 3. Install Dependencies
 
 ```bash
 flutter pub get
-flutter run
 ```
 
-Untuk menjalankan versi web:
+### 4. Configure Firebase
+
+Configure your own Firebase project and add the required Firebase configuration files for Flutter Web.
+
+Enable:
+
+- Firebase Authentication
+- Cloud Firestore
+
+### 5. Run the Application
 
 ```bash
 flutter run -d chrome
 ```
 
-## Konfigurasi Firebase
+### 6. Build for Web
 
-Aplikasi memerlukan konfigurasi Firebase yang sesuai dengan project Firebase Smart Lab TIK.
+```bash
+flutter build web
+```
 
-Pastikan Firebase Authentication dan Cloud Firestore sudah dikonfigurasi sebelum menjalankan aplikasi.
+## Deployment
 
-## Catatan Arsitektur
+This project uses Firebase Hosting for web deployment.
 
-- Firebase Authentication digunakan untuk autentikasi pengguna.
-- Cloud Firestore digunakan untuk menyimpan data pengguna, laboratorium, jadwal, dan reservasi.
-- Aplikasi mengakses Firebase secara langsung.
-- Tidak diperlukan server Flask atau database MySQL untuk menjalankan aplikasi saat ini.
-- Akses data tetap harus dilindungi menggunakan Firestore Security Rules.
+```bash
+firebase deploy --only hosting
+```
 
-## Pengembang
+## Live Application
 
-Proyek Smart Lab TIK  
-Program Studi Teknologi Rekayasa Komputer Jaringan  
-Politeknik Negeri Lhokseumawe
+**Try Smart Lab TIK:**
+
+[https://smart-lab-tik-6f2a7.web.app/](https://smart-lab-tik-6f2a7.web.app/)
+
+## Developer
+
+**Haikal**
+
+Computer Network Engineering Student
+
+Interested in:
+
+- Web Application Development
+- Mobile Application Development
+- Cloud Computing
+- Network Technology
+
+GitHub: [https://github.com/Haikal412006](https://github.com/Haikal412006)
+
+---
+
+\<p align="center">
+&#x20; Developed as an academic project at Politeknik Negeri Lhokseumawe.
+\</p>
