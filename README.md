@@ -1,64 +1,39 @@
 # Smart Lab TIK
 
-A web-based laboratory information and reservation system developed to help students and lecturers check laboratory availability and manage laboratory reservations at the Information Technology Building, Politeknik Negeri Lhokseumawe.
-
-\<p align="center">   \<img src="app/web/logo-smartlab.png" alt="Smart Lab TIK Logo" width="180"> \</p>
-
-\<p align="center">
-&#x20; \*\*Flutter Web • Firebase Authentication • Cloud Firestore\*\*
-\</p>
-
-\<p align="center">
-&#x20; \<a href="[https://smart-lab-tik-6f2a7.web.app/](https://smart-lab-tik-6f2a7.web.app/)">Live Demo\</a> •
-&#x20; \<a href="[https://github.com/Haikal412006/smart-lab-tik](https://github.com/Haikal412006/smart-lab-tik)">Source Code\</a>
-\</p>
+\<p align="center">   \<strong>Laboratory Information & Reservation System\</strong>   \<br>   A web-based application for laboratory information and reservation management at Politeknik Negeri Lhokseumawe.   \<br>\<br>   \<a href="[https://smart-lab-tik-6f2a7.web.app/](https://smart-lab-tik-6f2a7.web.app/)">Live Demo\</a> \</p>
 
 ---
 
-## Overview
+## About
 
-Smart Lab TIK is designed to make laboratory information and reservation processes easier to access. Users can view laboratory availability, submit reservation requests, and monitor their reservation status through a web application.
+Smart Lab TIK is a web application developed to help students and lecturers access laboratory information, check availability, view usage schedules, and submit laboratory reservation requests.
 
-The application uses Firebase as its backend service, without requiring a separate server.
+The application uses Firebase services for authentication and data management.
 
-## Features
+## Key Features
 
-- **User Authentication** – Login based on user accounts and roles.
-- **Laboratory Information** – View laboratory details and availability.
-- **Reservation System** – Submit laboratory reservation requests.
-- **Reservation Management** – Manage and review reservation requests.
-- **Admin Approval** – Administrators can approve or reject reservations.
-- **Schedule Information** – View laboratory usage schedules.
-- **Reservation Validation** – Validate reservation times and prevent overlapping bookings.
+- User authentication for students, lecturers, and administrators.
+- Laboratory information and availability.
+- Laboratory usage schedules.
+- Online laboratory reservations.
+- Reservation history and status monitoring.
+- Admin approval and rejection of reservations.
+- Reservation time and schedule validation.
+
+## Application Screenshots
+
+\<table>   \<tr>     \<td width="50%">       \<strong>Login Page\</strong>\<br>       \<img src="screenshots/login.png" width="100%">     \</td>     \<td width="50%">       \<strong>Dashboard\</strong>\<br>       \<img src="screenshots/dashboard.png" width="100%">     \</td>   \</tr>   \<tr>     \<td>       \<strong>Laboratory List\</strong>\<br>       \<img src="screenshots/laboratories.png" width="100%">     \</td>     \<td>       \<strong>Laboratory Detail\</strong>\<br>       \<img src="screenshots/laboratory-detail.png" width="100%">     \</td>   \</tr>   \<tr>     \<td>       \<strong>Reservation Form\</strong>\<br>       \<img src="screenshots/reservation-form.png" width="100%">     \</td>     \<td>       \<strong>My Reservations\</strong>\<br>       \<img src="screenshots/my-reservations.png" width="100%">     \</td>   \</tr>   \<tr>     \<td colspan="2" align="center">       \<strong>Admin Reservation Approval\</strong>\<br>       \<img src="screenshots/admin-approval.png" width="85%">     \</td>   \</tr> \</table>
 
 ## Technology Stack
 
-| Technology              | Usage                       |
+| Technology              | Purpose                     |
 | ----------------------- | --------------------------- |
 | Flutter                 | Web application development |
-| Dart                    | Main programming language   |
+| Dart                    | Programming language        |
 | Firebase Authentication | User authentication         |
 | Cloud Firestore         | Database                    |
-| Firebase Hosting        | Application deployment      |
+| Firebase Hosting        | Web deployment              |
 | Git & GitHub            | Version control             |
-
-## Application Preview
-
-Add screenshots of the application in this section.
-
-Suggested screenshots:
-
-- `screenshots/login.png` – Login page
-- `screenshots/home.png` – Main dashboard
-- `screenshots/laboratories.png` – Laboratory list
-- `screenshots/reservation.png` – Reservation form
-- `screenshots/admin.png` – Admin reservation management
-
-Example:
-
-```markdown
-![Home Dashboard](screenshots/home.png)
-```
 
 ## User Roles
 
@@ -68,78 +43,60 @@ Example:
 | Dosen     | View laboratory and reservation information |
 | Admin     | Manage and review reservations              |
 
-## Installation and Setup
+## Installation
 
-### 1. Clone the Repository
+Clone the repository:
 
 ```bash
 git clone https://github.com/Haikal412006/smart-lab-tik.git
 ```
 
-### 2. Open the Application Folder
+Open the application directory:
 
 ```bash
 cd smart-lab-tik/app
 ```
 
-### 3. Install Dependencies
+Install dependencies:
 
 ```bash
 flutter pub get
 ```
 
-### 4. Configure Firebase
-
-Configure your own Firebase project and add the required Firebase configuration files for Flutter Web.
-
-Enable:
-
-- Firebase Authentication
-- Cloud Firestore
-
-### 5. Run the Application
+Configure Firebase for your own project, then run:
 
 ```bash
 flutter run -d chrome
 ```
 
-### 6. Build for Web
+## Deployment
+
+Build the web application:
 
 ```bash
 flutter build web
 ```
 
-## Deployment
-
-This project uses Firebase Hosting for web deployment.
+Deploy using Firebase Hosting:
 
 ```bash
 firebase deploy --only hosting
 ```
 
-## Live Application
+## Live Demo
 
-**Try Smart Lab TIK:**
+**Application:** [https://smart-lab-tik-6f2a7.web.app/](https://smart-lab-tik-6f2a7.web.app/)
 
-[https://smart-lab-tik-6f2a7.web.app/](https://smart-lab-tik-6f2a7.web.app/)
+---
 
 ## Developer
 
 **Haikal**
-
 Computer Network Engineering Student
+Politeknik Negeri Lhokseumawe
 
-Interested in:
-
-- Web Application Development
-- Mobile Application Development
-- Cloud Computing
-- Network Technology
-
-GitHub: [https://github.com/Haikal412006](https://github.com/Haikal412006)
-
----
+[GitHub Profile](https://github.com/Haikal412006)
 
 \<p align="center">
-&#x20; Developed as an academic project at Politeknik Negeri Lhokseumawe.
+&#x20; \<sub>Developed as an academic project.\</sub>
 \</p>
